@@ -1,0 +1,112 @@
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 844px;
+  background-color: #f4f4f4;
+}
+
+.settings-header {
+  background-color: #ffffff;
+  padding: 20px 24px 16px 24px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.settings-header-title {
+  font-family: var(--font);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+  letter-spacing: -0.2px;
+}
+
+.settings-body {
+  padding: 28px 20px 24px 20px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #e0e0e0;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.camera-btn {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 28px;
+  height: 28px;
+  background-color: var(--purple-primary);
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  padding: 0;
+}
+
+.camera-btn:hover {
+  background-color: #5a2fd4;
+}
+
+.camera-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-name {
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: -0.1px;
+}
+
+.profile-email {
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--text-gray);
+  font-weight: 400;
+}
+
+.profile-bio {
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--text-dark);
+  line-height: 1.6;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.divider {
+  border: none;
+  border-top: 1.5px dashed #cccccc;
+  width: 100%;
+}

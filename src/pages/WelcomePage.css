@@ -1,0 +1,87 @@
+.welcome-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 844px;
+  background-color: #f4f4f4;
+  padding: 0 24px 40px 24px;
+}
+
+.welcome-spacer {
+  flex: 1;
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.welcome-title {
+  font-family: var(--font);
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+.welcome-subtitle {
+  font-family: var(--font);
+  font-size: 15px;
+  color: var(--text-gray);
+  line-height: 1.5;
+  margin-bottom: 32px;
+  font-weight: 400;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 17px 24px;
+  border-radius: 8px;
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+  letter-spacing: 0.1px;
+}
+
+.btn:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background-color: var(--purple-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #5a2fd4;
+}
+
+.btn-secondary {
+  background-color: var(--purple-bg);
+  color: var(--text-dark);
+}
+
+.btn-secondary:hover {
+  background-color: #ddd5f8;
+}
+
+.btn-gray {
+  background-color: #cccccc;
+  color: #555555;
+}
+
+.btn-gray:hover {
+  background-color: #bbbbbb;
+}
